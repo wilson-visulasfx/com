@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilson Visuals FX | Learn. Create. Grow.</title>
+    <meta name="description" content="Wilson Visuals FX - Learn. Create. Grow. Video editing tutorials, tips, and creative techniques by Wilson.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <canvas id="cursor-particles"></canvas>
+    <div id="cursor-dot" class="cursor-wrapper"><div class="cursor-dot-inner"></div></div>
+    <div id="cursor-ring" class="cursor-wrapper"><div class="cursor-ring-inner"></div></div>
+
+    <div class="animated-bg"></div>
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero reveal">
+            <div class="profile-photo-container">
+                <img src="profile.jpg" alt="Wilson Profile" class="profile-photo">
+            </div>
+            <h1 class="hero-title">Wilson Visuals FX</h1>
+            <h2 class="hero-subtitle">Learn. <span class="gradient-text">Create.</span> Grow.</h2>
+            <p class="hero-desc">I'm Wilson, a content creator passionate about video editing. I create beginner-friendly tutorials, creative editing techniques, and practical tips to help creators improve their editing skills.</p>
+            
+            <div class="hero-actions">
+                <a href="https://www.youtube.com/@Wilson_Visuals-fx" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    <i data-lucide="youtube"></i> Watch on YouTube
+                </a>
+                <a href="https://www.instagram.com/wilson_visualsfx?igsh=bjBwcmphaWVsZXB4" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    <i data-lucide="instagram"></i> Follow on Instagram
+                </a>
+            </div>
+        </section>
+
+        <!-- What I Do Section -->
+        <section class="what-i-do reveal">
+            <h3 class="section-title">What I Do</h3>
+            <div class="cards-grid">
+                <div class="card glass">
+                    <div class="card-icon"><i data-lucide="film"></i></div>
+                    <h4 class="card-title">Video Editing Tutorials</h4>
+                    <p class="card-desc">Step-by-step guides to master your editing software and workflow.</p>
+                </div>
+                <div class="card glass">
+                    <div class="card-icon"><i data-lucide="zap"></i></div>
+                    <h4 class="card-title">Editing Tips & Tricks</h4>
+                    <p class="card-desc">Quick, actionable advice to speed up your editing process.</p>
+                </div>
+                <div class="card glass">
+                    <div class="card-icon"><i data-lucide="sparkles"></i></div>
+                    <h4 class="card-title">Creative Effects</h4>
+                    <p class="card-desc">Learn how to create stunning visual effects that captivate viewers.</p>
+                </div>
+                <div class="card glass">
+                    <div class="card-icon"><i data-lucide="compass"></i></div>
+                    <h4 class="card-title">Creator Journey</h4>
+                    <p class="card-desc">Insights and lessons learned from my own content creation path.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Connect Section -->
+        <section class="connect reveal">
+            <h3 class="section-title">Connect With Me</h3>
+            <div class="contact-cards">
+                <a href="https://www.youtube.com/@Wilson_Visuals-fx" target="_blank" rel="noopener noreferrer" class="contact-card glass">
+                    <div class="contact-icon"><i class="fa-brands fa-youtube"></i></div>
+                    <div class="contact-info">
+                        <span class="contact-platform">YouTube</span>
+                        <span class="contact-handle">@Wilson_Visuals-fx</span>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/wilson_visualsfx?igsh=bjBwcmphaWVsZXB4" target="_blank" rel="noopener noreferrer" class="contact-card glass">
+                    <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <div class="contact-info">
+                        <span class="contact-platform">Instagram</span>
+                        <span class="contact-handle">@wilson_visualsfx</span>
+                    </div>
+                </a>
+                <a href="mailto:wilsonvisualsfx@gmail.com" class="contact-card glass">
+                    <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="contact-info">
+                        <span class="contact-platform">Email</span>
+                        <span class="contact-handle">wilsonvisualsfx@gmail.com</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer reveal">
+            <p>&copy; 2026 Wilson Visuals FX. All rights reserved.</p>
+        </footer>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
